@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Практична робота 3"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Варіант 6"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_marginBottom="40dp" />
+
+        <Button
+            android:id="@+id/btnLevel1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Рівень 1: Ділення двох чисел"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnLevel2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Рівень 2: Гра «Кістки»"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnLevel3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Рівень 3: Кількість речень у файлах"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnLevel4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Рівень 4: Однакові рядки у файлах" />
+
+    </LinearLayout>
+
+</ScrollView>
